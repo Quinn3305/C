@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1734783237 source:d:\piedc\18-perfectsquare\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1741880399 source:d:\piedc\28-checkprimev4\main.c
+	<stdio.h>
+	<stdlib.h>
+

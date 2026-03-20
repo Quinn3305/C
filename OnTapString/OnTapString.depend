@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1741986234 source:d:\piedc\ontapstring\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

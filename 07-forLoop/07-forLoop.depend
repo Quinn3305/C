@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1733927662 source:d:\piedc\07-forloop\main.c
+	<stdio.h>
+	<stdlib.h>
+

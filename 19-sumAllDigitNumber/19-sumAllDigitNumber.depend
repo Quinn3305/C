@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1735065252 source:d:\piedc\19-sumalldigitnumber\main.c
+	<stdio.h>
+	<stdlib.h>
+

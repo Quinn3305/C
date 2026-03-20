@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1737225711 source:d:\piedc\22-inductivev2\main.c
+	<stdio.h>
+	<stdlib.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1741954812 source:d:\piedc\ontapmang\main.c
+	<stdio.h>
+	<stdlib.h>
+

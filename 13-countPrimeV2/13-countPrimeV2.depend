@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1734762503 source:d:\piedc\13-countprimev2\main.c
+	<stdio.h>
+	<stdlib.h>
+

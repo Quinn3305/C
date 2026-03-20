@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1741787920 source:d:\piedc\47-stringbasic2\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

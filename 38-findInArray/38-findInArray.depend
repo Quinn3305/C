@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1741847476 source:d:\piedc\38-findinarray\main.c
+	<stdio.h>
+	<stdlib.h>
+

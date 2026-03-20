@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1743076413 source:d:\piedc\49-studentmanagement\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

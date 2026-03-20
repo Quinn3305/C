@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1734763405 source:d:\piedc\homework\hw01-21-12-sumprime\main.c
+	<stdio.h>
+	<stdlib.h>
+

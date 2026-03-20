@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1734614301 source:d:\piedc\test\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1740803836 source:d:\piedc\homework\test\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+

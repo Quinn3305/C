@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1741961795 source:d:\piedc\42-delarray\main.c
+	<stdio.h>
+	<stdlib.h>
+

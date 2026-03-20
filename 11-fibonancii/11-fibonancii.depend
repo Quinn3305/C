@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1734521450 source:d:\piedc\11-fibonancii\main.c
+	<stdio.h>
+	<stdlib.h>
+

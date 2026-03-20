@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1736681097 source:d:\piedc\32-intputoutputarrayfuc\main.c
+	<stdio.h>
+	<stdlib.h>
+

@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1740805708 source:d:\piedc\hwontapc1\main.c
+	<stdio.h>
+	<stdlib.h>
+
